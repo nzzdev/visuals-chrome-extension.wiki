@@ -1,1 +1,1 @@
-Welcome to the visuals-chrome-extension wiki!
+* [Privacy policy](wiki/Privacy-policy)
